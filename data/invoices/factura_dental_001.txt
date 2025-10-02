@@ -1,0 +1,5 @@
+Proveedor: Clínica Dental Sonrisa
+Fecha del servicio: 2025-08-21
+Moneda: USD
+Monto total: 120.00
+N° de póliza: ABC-123

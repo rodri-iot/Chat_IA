@@ -1,0 +1,9 @@
+GOOGLE_API_KEY=tu_api_key_de_google_ai_studio
+EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+VECTOR_DB=chroma
+CHROMA_PATH=.chroma
+TOP_K=6
+RERANK=off
+
+.venv/
+.env
